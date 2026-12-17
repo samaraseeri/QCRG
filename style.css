@@ -247,15 +247,15 @@ a:active {
     }
 }
 
-/* Highlight MailingList Registration in both sidenav and mobile border-list */
+/* Preview-style blue highlight & Sign up pill badge */
 .sidenav a.sidenav-highlight,
 .sidenav a.sidenav-highlight:link,
 .sidenav a.sidenav-highlight:visited,
 .border-list li.highlight-item a,
 .border-list li.highlight-item a:link,
 .border-list li.highlight-item a:visited {
-    font-weight: 700;
-    color: #ffd43b;
+    font-weight: 700 !important;
+    color: #4dabf7 !important;
 }
 
 .highlight-item {
@@ -266,33 +266,33 @@ a:active {
 
 .sidenav-highlight .badge,
 .highlight-item .badge {
-    display: inline-block;
-    margin-left: 6px;
-    padding: 2px 7px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    line-height: 1.2;
-    white-space: nowrap;
-    color: #00303F;
-    background-color: #ffd43b;
-    border-radius: 999px;
-    animation: attentionPulse 2s ease-in-out 3;
+    display: inline-block !important;
+    margin-top: 4px !important;
+    padding: 2px 8px !important;
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    color: #ffffff !important;
+    background-color: #0d6efd !important;
+    border-radius: 999px !important;
+    animation: attentionPulse 2s ease-in-out 3 !important;
 }
 
 @keyframes attentionPulse {
     0%, 100% {
         transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(255, 212, 59, 0.7);
+        box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.65);
     }
     50% {
-        transform: scale(1.08);
-        box-shadow: 0 0 0 8px rgba(255, 212, 59, 0);
+        transform: scale(1.06);
+        box-shadow: 0 0 0 8px rgba(13, 110, 253, 0);
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .sidenav-highlight .badge,
     .highlight-item .badge {
-        animation: none;
+        animation: none !important;
     }
 }
